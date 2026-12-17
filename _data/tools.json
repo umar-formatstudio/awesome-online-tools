@@ -2161,4 +2161,13 @@
     "pricing": "Free",
     "featured": false
   }
+,
+  {
+    "name": "Format Studio Hashtag Generator",
+    "url": "https://formatstudio.site/hashtag-generator.html",
+    "description": "Builds small hashtag sets from a topic, sized for Instagram's current five-hashtag limit, with broad and niche tags balanced in each set.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  }
 ]
