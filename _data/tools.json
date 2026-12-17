@@ -2161,4 +2161,13 @@
     "pricing": "Free",
     "featured": false
   }
+,
+  {
+    "name": "Format Studio Character Counter",
+    "url": "https://formatstudio.site/character-counter.html",
+    "description": "Counts characters and words live against Instagram, TikTok, LinkedIn and X limits, including how styled Unicode letters count double on some platforms.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  }
 ]
