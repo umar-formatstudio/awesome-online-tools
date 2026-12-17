@@ -2161,4 +2161,13 @@
     "pricing": "Free",
     "featured": false
   }
+,
+  {
+    "name": "Format Studio Image Converter",
+    "url": "https://formatstudio.site/image-converter.html",
+    "description": "Converts SVG, WebP, PNG and JPG images locally in your browser using the Canvas API. Files are never uploaded to a server.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  }
 ]
