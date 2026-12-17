@@ -2161,4 +2161,13 @@
     "pricing": "Free",
     "featured": false
   }
+,
+  {
+    "name": "Format Studio Fancy Text Generator",
+    "url": "https://formatstudio.site/fancy-text-generator.html",
+    "description": "Converts plain text into 34 copy-and-paste Unicode styles, including bold, script and gothic, for bios and headlines. Runs entirely in your browser, no account.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  }
 ]
