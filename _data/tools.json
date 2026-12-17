@@ -2161,4 +2161,12 @@
     "pricing": "Free",
     "featured": false
   }
+  {
+    "name": "Format Studio Caption Formatter",
+    "url": "https://formatstudio.site/caption-formatter.html",
+    "description": "Formats Instagram, TikTok and LinkedIn captions in your browser, keeping blank lines with an invisible character and counting characters and hashtags against platform limits.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  }
 ]
